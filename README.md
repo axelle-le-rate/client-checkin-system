@@ -22,10 +22,6 @@ The banker still makes the call. The AI just makes sure nobody falls through the
 
 Clients receive a simple, mobile-friendly check-in form with conditional logic that adapts based on their answers.
 
-![Form Page 1](/Users/axellejimenez/Desktop/Client_Pics/1.png)
-![Form Page 2](/Users/axellejimenez/Desktop/Client_Pics/2.png)
-![Form Page 3](/Users/axellejimenez/Desktop/Client_Pics/3.png)
-
 ## Tech Stack
 
 - Google Forms — client-facing check-in form with conditional logic
